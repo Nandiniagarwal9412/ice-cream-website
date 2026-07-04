@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Family Pack{% endblock title %}
+
+{% block body %}
+
+<div class="container-fluid bg-primary text-white py-5">
+    <div class="container text-center">
+        <h1 class="display-2">👨‍👩‍👧‍👦 Family Packs</h1>
+        <p class="lead">Perfect for sharing happiness</p>
+    </div>
+</div>
+
+<div class="container my-5">
+
+    <div class="card shadow-lg border-0 rounded-4 mb-4">
+        <div class="row g-0">
+
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a"
+                     class="img-fluid h-100"
+                     style="object-fit:cover;">
+            </div>
+
+            <div class="col-md-8">
+                <div class="card-body p-5">
+                    <h2>Chocolate Family Pack</h2>
+                    <p>
+                        1 Liter premium chocolate ice cream.
+                        Perfect for family celebrations.
+                    </p>
+                    <h3 class="text-danger">₹399</h3>
+                    <button class="btn btn-primary btn-lg rounded-pill">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="row g-0">
+
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1534706936160-d5ee67737249"
+                     class="img-fluid h-100"
+                     style="object-fit:cover;">
+            </div>
+
+            <div class="col-md-8">
+                <div class="card-body p-5">
+                    <h2>Mixed Flavor Pack</h2>
+                    <p>
+                        Combination of vanilla, strawberry
+                        and chocolate flavors.
+                    </p>
+                    <h3 class="text-danger">₹499</h3>
+                    <button class="btn btn-primary btn-lg rounded-pill">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock body %}

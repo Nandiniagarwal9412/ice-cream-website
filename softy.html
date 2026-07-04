@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Softy{% endblock title %}
+
+{% block body %}
+
+<div class="container-fluid bg-warning text-dark py-5">
+    <div class="container text-center">
+        <h1 class="display-2">🍧 Softy Corner</h1>
+        <p class="lead">Fresh, creamy and irresistible softies</p>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row">
+
+        <div class="col-md-6 mb-4">
+            <div class="card shadow border-0 rounded-4">
+                <div class="row g-0">
+                    <div class="col-5">
+                        <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57"
+                             class="img-fluid h-100"
+                             style="object-fit:cover;">
+                    </div>
+                    <div class="col-7">
+                        <div class="card-body">
+                            <h3>Chocolate Softy</h3>
+                            <p>Rich and smooth chocolate softy.</p>
+                            <h5 class="text-danger">₹80</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card shadow border-0 rounded-4">
+                <div class="row g-0">
+                    <div class="col-5">
+                        <img src="https://images.unsplash.com/photo-1629385697093-57be2cc97fa6"
+                             class="img-fluid h-100"
+                             style="object-fit:cover;">
+                    </div>
+                    <div class="col-7">
+                        <div class="card-body">
+                            <h3>Vanilla Softy</h3>
+                            <p>Classic soft and creamy vanilla.</p>
+                            <h5 class="text-danger">₹70</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock body %}
